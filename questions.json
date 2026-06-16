@@ -1,0 +1,504 @@
+{
+  "tema1": [
+    {
+      "id": 1,
+      "question": "Según los apuntes, ¿cuál es la diferencia principal entre 'Dato' e 'Información'?",
+      "answers": [
+        {"id": 1, "answer": "El dato tiene contexto y la información es un hecho aislado.", "correct": false},
+        {"id": 2, "answer": "El dato es un hecho aislado sin contexto, mientras que la información son datos procesados con significado.", "correct": true},
+        {"id": 3, "answer": "El dato permite tomar decisiones, la información no.", "correct": false},
+        {"id": 4, "answer": "Ambos son sinónimos exactos en Sistemas de Información.", "correct": false}
+      ]
+    },
+    {
+      "id": 2,
+      "question": "¿Qué tipo de dato requiere de IA o lenguajes como LM para procesarse porque no tiene formato ni organización clara?",
+      "answers": [
+        {"id": 1, "answer": "Estructurados", "correct": false},
+        {"id": 2, "answer": "Semiestructurados", "correct": false},
+        {"id": 3, "answer": "No estructurados", "correct": true},
+        {"id": 4, "answer": "Categóricos", "correct": false}
+      ]
+    },
+    {
+      "id": 3,
+      "question": "En el contexto de Calidad del Dato, ¿qué característica asegura que no existan duplicados para una misma entidad?",
+      "answers": [
+        {"id": 1, "answer": "Vigencia", "correct": false},
+        {"id": 2, "answer": "Unicidad", "correct": true},
+        {"id": 3, "answer": "Fiabilidad", "correct": false},
+        {"id": 4, "answer": "Coherencia", "correct": false}
+      ]
+    },
+    {
+      "id": 4,
+      "question": "¿Qué sistema empresarial es el núcleo que centraliza datos financieros y operativos (Ej: SAP, Oracle Cloud)?",
+      "answers": [
+        {"id": 1, "answer": "CRM", "correct": false},
+        {"id": 2, "answer": "SCM", "correct": false},
+        {"id": 3, "answer": "ERP", "correct": true},
+        {"id": 4, "answer": "BI", "correct": false}
+      ]
+    },
+    {
+      "id": 5,
+      "question": "¿Qué tipo de sistema utilizaría principalmente una empresa de transporte y reparto como UPS para optimizar sus rutas?",
+      "answers": [
+        {"id": 1, "answer": "TMS (Transportation Management System)", "correct": true},
+        {"id": 2, "answer": "DMS (Document Management System)", "correct": false},
+        {"id": 3, "answer": "HCM (Human Capital Management)", "correct": false},
+        {"id": 4, "answer": "POS (Point of Sale)", "correct": false}
+      ]
+    },
+    {
+      "id": 6,
+      "question": "¿Cómo se denomina al sistema antiguo que sigue en uso para soportar operaciones críticas pese a sus limitaciones de evolución?",
+      "answers": [
+        {"id": 1, "answer": "Sistema Shadow IT", "correct": false},
+        {"id": 2, "answer": "Sistema Legado", "correct": true},
+        {"id": 3, "answer": "Sistema ERP", "correct": false},
+        {"id": 4, "answer": "Sistema de Inteligencia de Negocio", "correct": false}
+      ]
+    },
+    {
+      "id": 7,
+      "question": "Ajustar parámetros del sistema estándar sin programar se conoce como:",
+      "answers": [
+        {"id": 1, "answer": "Desarrollo desde cero", "correct": false},
+        {"id": 2, "answer": "Personalización", "correct": false},
+        {"id": 3, "answer": "Configuración o parametrización", "correct": true},
+        {"id": 4, "answer": "Shadow IT", "correct": false}
+      ]
+    },
+    {
+      "id": 8,
+      "question": "¿Qué es el 'Shadow IT' en una organización?",
+      "answers": [
+        {"id": 1, "answer": "Uso de software en modo oscuro para ahorrar energía.", "correct": false},
+        {"id": 2, "answer": "Sistemas aprobados y gestionados exclusivamente por el departamento TI.", "correct": false},
+        {"id": 3, "answer": "Uso de tecnología, apps o dispositivos no aprobados ni controlados por el departamento de TI.", "correct": true},
+        {"id": 4, "answer": "Copias de seguridad que se realizan en segundo plano.", "correct": false}
+      ]
+    },
+    {
+      "id": 9,
+      "question": "¿Qué rol directivo (C-Level) tiene como principal enfoque la estrategia TIC y alinear la tecnología con el negocio?",
+      "answers": [
+        {"id": 1, "answer": "CISO", "correct": false},
+        {"id": 2, "answer": "CIO", "correct": true},
+        {"id": 3, "answer": "CTO", "correct": false},
+        {"id": 4, "answer": "CDO", "correct": false}
+      ]
+    },
+    {
+      "id": 10,
+      "question": "Si una empresa quiere implantar un modelo de gobierno del dato, políticas y calidad de datos, ¿quién lo lidera?",
+      "answers": [
+        {"id": 1, "answer": "CDO", "correct": true},
+        {"id": 2, "answer": "CISO", "correct": false},
+        {"id": 3, "answer": "CTO", "correct": false},
+        {"id": 4, "answer": "Gestor de proyectos", "correct": false}
+      ]
+    },
+    {
+      "id": 11,
+      "question": "¿Qué marco de gobierno de TI se enfoca principalmente en la gestión eficiente de los servicios (ej. incidentes, cambios, SLA)?",
+      "answers": [
+        {"id": 1, "answer": "COBIT", "correct": false},
+        {"id": 2, "answer": "ITIL", "correct": true},
+        {"id": 3, "answer": "ISO/IEC 38500", "correct": false},
+        {"id": 4, "answer": "Scrum", "correct": false}
+      ]
+    },
+    {
+      "id": 12,
+      "question": "En el ciclo de vida de un sistema, la fase donde se verifica que el sistema funcione correctamente y sin errores es:",
+      "answers": [
+        {"id": 1, "answer": "Diseño", "correct": false},
+        {"id": 2, "answer": "Análisis de requisitos", "correct": false},
+        {"id": 3, "answer": "Pruebas", "correct": true},
+        {"id": 4, "answer": "Mantenimiento", "correct": false}
+      ]
+    },
+    {
+      "id": 13,
+      "question": "¿Qué modelo de desarrollo se caracteriza por ser un proceso lineal y secuencial donde cada fase debe completarse antes de pasar a la siguiente?",
+      "answers": [
+        {"id": 1, "answer": "Cascada", "correct": true},
+        {"id": 2, "answer": "Espiral", "correct": false},
+        {"id": 3, "answer": "Scrum", "correct": false},
+        {"id": 4, "answer": "Kanban", "correct": false}
+      ]
+    },
+    {
+      "id": 14,
+      "question": "En Scrum, ¿qué es el 'Product Backlog'?",
+      "answers": [
+        {"id": 1, "answer": "El resultado funcional del trabajo al final de un sprint.", "correct": false},
+        {"id": 2, "answer": "La reunión diaria breve para coordinar el trabajo.", "correct": false},
+        {"id": 3, "answer": "La lista priorizada de requisitos o funcionalidades del producto.", "correct": true},
+        {"id": 4, "answer": "El encargado de verificar la calidad del software.", "correct": false}
+      ]
+    },
+    {
+      "id": 15,
+      "question": "¿Qué modelo ágil se basa en un flujo continuo de trabajo visualizado en un tablero, con limitación de tareas en curso (WIP)?",
+      "answers": [
+        {"id": 1, "answer": "Scrum", "correct": false},
+        {"id": 2, "answer": "Extreme Programming (XP)", "correct": false},
+        {"id": 3, "answer": "Crystal", "correct": false},
+        {"id": 4, "answer": "Kanban", "correct": true}
+      ]
+    },
+    {
+      "id": 16,
+      "question": "En Extreme Programming (XP), la práctica de TDD significa:",
+      "answers": [
+        {"id": 1, "answer": "Desarrollo guiado por pruebas (escribir el test primero).", "correct": true},
+        {"id": 2, "answer": "Tablero de Desarrollo Diario.", "correct": false},
+        {"id": 3, "answer": "Transferencia de Datos Distribuidos.", "correct": false},
+        {"id": 4, "answer": "Trabajo de Desarrollo Delegado.", "correct": false}
+      ]
+    },
+    {
+      "id": 17,
+      "question": "¿Cuál de estas herramientas está más orientada a una planificación tradicional predictiva basada en diagramas de Gantt?",
+      "answers": [
+        {"id": 1, "answer": "Trello", "correct": false},
+        {"id": 2, "answer": "Microsoft Project", "correct": true},
+        {"id": 3, "answer": "Jira", "correct": false},
+        {"id": 4, "answer": "Asana", "correct": false}
+      ]
+    },
+    {
+      "id": 18,
+      "question": "En BPMN, ¿qué elemento representa una decisión o bifurcación en el flujo del proceso (ej: ¿Pago aprobado?)?",
+      "answers": [
+        {"id": 1, "answer": "Eventos", "correct": false},
+        {"id": 2, "answer": "Actividades", "correct": false},
+        {"id": 3, "answer": "Puertas de enlace (Gateways)", "correct": true},
+        {"id": 4, "answer": "Pools y Lanes", "correct": false}
+      ]
+    },
+    {
+      "id": 19,
+      "question": "Un requisito no funcional del sistema hace referencia a:",
+      "answers": [
+        {"id": 1, "answer": "Aquello que el usuario puede hacer (ej. registrarse, comprar).", "correct": false},
+        {"id": 2, "answer": "Condiciones sobre rendimiento, seguridad, usabilidad o normativa.", "correct": true},
+        {"id": 3, "answer": "Los datos que el sistema genera como salida.", "correct": false},
+        {"id": 4, "answer": "Las pantallas y bocetos de la interfaz gráfica.", "correct": false}
+      ]
+    },
+    {
+      "id": 20,
+      "question": "En la decisión 'Make' (desarrollo interno) frente a 'Buy' (solución externa), ¿qué ventaja principal ofrece el 'Make'?",
+      "answers": [
+        {"id": 1, "answer": "Baja inversión inicial y costes fijos reducidos.", "correct": false},
+        {"id": 2, "answer": "Menor tiempo de implementación.", "correct": false},
+        {"id": 3, "answer": "Alto control global y máxima personalización al negocio.", "correct": true},
+        {"id": 4, "answer": "Se evita la responsabilidad del mantenimiento.", "correct": false}
+      ]
+    },
+    {
+      "id": 21,
+      "question": "¿Cuál de los siguientes es un método de estimación o tasación de software?",
+      "answers": [
+        {"id": 1, "answer": "Puntos de Función (Function Points)", "correct": true},
+        {"id": 2, "answer": "BPMN", "correct": false},
+        {"id": 3, "answer": "Kanban", "correct": false},
+        {"id": 4, "answer": "ITIL", "correct": false}
+      ]
+    },
+    {
+      "id": 22,
+      "question": "¿Qué lenguaje de programación se asocia típicamente con el ERP de SAP para desarrollos empresariales?",
+      "answers": [
+        {"id": 1, "answer": "Java", "correct": false},
+        {"id": 2, "answer": "Python", "correct": false},
+        {"id": 3, "answer": "ABAP", "correct": true},
+        {"id": 4, "answer": "C#", "correct": false}
+      ]
+    },
+    {
+      "id": 23,
+      "question": "El término 'Deuda técnica' hace referencia a:",
+      "answers": [
+        {"id": 1, "answer": "El dinero que la empresa debe al proveedor de software SaaS.", "correct": false},
+        {"id": 2, "answer": "El coste oculto generado por un desarrollo descontrolado, rápido o con mal código.", "correct": true},
+        {"id": 3, "answer": "La inversión inicial necesaria para comprar hardware.", "correct": false},
+        {"id": 4, "answer": "El presupuesto asignado para formación del usuario.", "correct": false}
+      ]
+    },
+    {
+      "id": 24,
+      "question": "En el modelo 'Vibe Coding', ¿cuál es el rol principal del usuario?",
+      "answers": [
+        {"id": 1, "answer": "Escribir el código línea a línea.", "correct": false},
+        {"id": 2, "answer": "Centrarse en la funcionalidad e intención mientras la IA genera el código.", "correct": true},
+        {"id": 3, "answer": "Evitar completamente el uso de IA.", "correct": false},
+        {"id": 4, "answer": "Realizar pruebas de penetración (pentesting).", "correct": false}
+      ]
+    },
+    {
+      "id": 25,
+      "question": "¿En qué entorno del sistema se utiliza típicamente datos reales y tiene impacto directo en el negocio si hay un fallo?",
+      "answers": [
+        {"id": 1, "answer": "Entorno de Desarrollo", "correct": false},
+        {"id": 2, "answer": "Entorno de Pruebas", "correct": false},
+        {"id": 3, "answer": "Entorno de Testing", "correct": false},
+        {"id": 4, "answer": "Entorno de Producción", "correct": true}
+      ]
+    },
+    {
+      "id": 26,
+      "question": "El mantenimiento que incorpora nuevas funcionalidades o mejoras según necesidades del negocio se denomina:",
+      "answers": [
+        {"id": 1, "answer": "Correctivo", "correct": false},
+        {"id": 2, "answer": "Preventivo", "correct": false},
+        {"id": 3, "answer": "Evolutivo", "correct": true},
+        {"id": 4, "answer": "Predictivo", "correct": false}
+      ]
+    },
+    {
+      "id": 27,
+      "question": "¿Qué indicador KPI mide el tiempo promedio para recuperar el sistema tras un fallo?",
+      "answers": [
+        {"id": 1, "answer": "ROI", "correct": false},
+        {"id": 2, "answer": "MTTR (Mean Time To Repair)", "correct": true},
+        {"id": 3, "answer": "MTBF (Mean Time Between Failures)", "correct": false},
+        {"id": 4, "answer": "Uptime", "correct": false}
+      ]
+    },
+    {
+      "id": 28,
+      "question": "¿Cuál es la principal diferencia entre Auditoría y Peritaje?",
+      "answers": [
+        {"id": 1, "answer": "La auditoría evalúa tras un desastre legal y el peritaje es mantenimiento diario.", "correct": false},
+        {"id": 2, "answer": "La auditoría es un enfoque preventivo de cumplimiento, y el peritaje analiza un hecho concreto ya sucedido.", "correct": true},
+        {"id": 3, "answer": "La auditoría es sólo para software externo, el peritaje para interno.", "correct": false},
+        {"id": 4, "answer": "No hay diferencia, ambos términos son sinónimos legales.", "correct": false}
+      ]
+    },
+    {
+      "id": 29,
+      "question": "En los modelos de servicios en la nube, ¿qué significa SaaS?",
+      "answers": [
+        {"id": 1, "answer": "System as a Service", "correct": false},
+        {"id": 2, "answer": "Software as a Service", "correct": true},
+        {"id": 3, "answer": "Security as a System", "correct": false},
+        {"id": 4, "answer": "Storage as a Service", "correct": false}
+      ]
+    },
+    {
+      "id": 30,
+      "question": "En el modelo IaaS (Infrastructure as a Service), ¿qué provee el proveedor externo?",
+      "answers": [
+        {"id": 1, "answer": "Aplicaciones completas listas para el usuario final.", "correct": false},
+        {"id": 2, "answer": "Recursos básicos como máquinas virtuales, redes y almacenamiento.", "correct": true},
+        {"id": 3, "answer": "Plataformas completas para programadores.", "correct": false},
+        {"id": 4, "answer": "Exclusivamente bases de datos.", "correct": false}
+      ]
+    },
+    {
+      "id": 31,
+      "question": "Al seleccionar un proveedor tecnológico, revisar exportación de datos y estándares ayuda a mitigar el riesgo de:",
+      "answers": [
+        {"id": 1, "answer": "Lock-in o dependencia del proveedor", "correct": true},
+        {"id": 2, "answer": "Shadow IT", "correct": false},
+        {"id": 3, "answer": "Obsolescencia funcional", "correct": false},
+        {"id": 4, "answer": "Bugs de desarrollo", "correct": false}
+      ]
+    },
+    {
+      "id": 32,
+      "question": "¿Qué métrica arquitectónica (RTO) se define como 'el tiempo máximo aceptable para recuperar el servicio'?",
+      "answers": [
+        {"id": 1, "answer": "Recovery Point Objective", "correct": false},
+        {"id": 2, "answer": "Recovery Time Objective", "correct": true},
+        {"id": 3, "answer": "Return To Operations", "correct": false},
+        {"id": 4, "answer": "Rate Time Organization", "correct": false}
+      ]
+    },
+    {
+      "id": 33,
+      "question": "El modelo de seguridad 'Zero Trust' se basa en el principio de:",
+      "answers": [
+        {"id": 1, "answer": "Confiar siempre en las conexiones desde la red interna.", "correct": false},
+        {"id": 2, "answer": "Verificar explícitamente y aplicar el mínimo privilegio asumiendo que hay brecha.", "correct": true},
+        {"id": 3, "answer": "Dar privilegios de administrador a todos los usuarios para facilitar el trabajo.", "correct": false},
+        {"id": 4, "answer": "Asumir que el antivirus es suficiente para proteger la red.", "correct": false}
+      ]
+    },
+    {
+      "id": 34,
+      "question": "En la regla 3-2-1 de copias de seguridad, ¿qué significa el '1'?",
+      "answers": [
+        {"id": 1, "answer": "Una copia almacenada fuera de la empresa (offsite/cloud).", "correct": true},
+        {"id": 2, "answer": "Un solo tipo de soporte utilizado.", "correct": false},
+        {"id": 3, "answer": "Un solo servidor dedicado a backups.", "correct": false},
+        {"id": 4, "answer": "Una hora máxima para la restauración.", "correct": false}
+      ]
+    },
+    {
+      "id": 35,
+      "question": "¿Qué normativa europea regula las medidas de ciberseguridad en operadores esenciales e importantes?",
+      "answers": [
+        {"id": 1, "answer": "RGPD", "correct": false},
+        {"id": 2, "answer": "Directiva NIS2", "correct": true},
+        {"id": 3, "answer": "Reglamento eIDAS", "correct": false},
+        {"id": 4, "answer": "DORA", "correct": false}
+      ]
+    },
+    {
+      "id": 36,
+      "question": "¿Qué política documenta las restricciones y usos permitidos de internet y correo por parte de los empleados?",
+      "answers": [
+        {"id": 1, "answer": "Política de control de accesos", "correct": false},
+        {"id": 2, "answer": "Política de copias de seguridad", "correct": false},
+        {"id": 3, "answer": "Acuerdo de confidencialidad (NDA)", "correct": false},
+        {"id": 4, "answer": "Política de uso aceptable (AUP)", "correct": true}
+      ]
+    },
+    {
+      "id": 37,
+      "question": "¿Qué tipo de obsolescencia ocurre cuando un software carece de parches y usa protocolos inseguros?",
+      "answers": [
+        {"id": 1, "answer": "Obsolescencia funcional", "correct": false},
+        {"id": 2, "answer": "Obsolescencia de conocimiento", "correct": false},
+        {"id": 3, "answer": "Obsolescencia de seguridad", "correct": true},
+        {"id": 4, "answer": "Obsolescencia económica", "correct": false}
+      ]
+    },
+    {
+      "id": 38,
+      "question": "Un 'Gemelo Digital' (Digital Twin) se define como:",
+      "answers": [
+        {"id": 1, "answer": "Un backup exacto almacenado en la nube.", "correct": false},
+        {"id": 2, "answer": "Un servidor redundante para alta disponibilidad.", "correct": false},
+        {"id": 3, "answer": "Réplica virtual de un objeto, proceso o sistema real.", "correct": true},
+        {"id": 4, "answer": "Una cuenta de usuario clonada.", "correct": false}
+      ]
+    },
+    {
+      "id": 39,
+      "question": "¿Qué significa RPO (Recovery Point Objective)?",
+      "answers": [
+        {"id": 1, "answer": "Cuánto tiempo el sistema puede estar apagado.", "correct": false},
+        {"id": 2, "answer": "La máxima pérdida de datos aceptable medida en tiempo.", "correct": true},
+        {"id": 3, "answer": "El número de copias de seguridad generadas.", "correct": false},
+        {"id": 4, "answer": "El presupuesto de recuperación ante desastres.", "correct": false}
+      ]
+    },
+    {
+      "id": 40,
+      "question": "En el contexto de la calidad del dato, ¿qué evalúa la 'Vigencia'?",
+      "answers": [
+        {"id": 1, "answer": "Que el dato no tenga errores ortográficos.", "correct": false},
+        {"id": 2, "answer": "Que el dato provenga de una base de datos relacional.", "correct": false},
+        {"id": 3, "answer": "La actualidad del dato, es decir, que refleje la realidad actual.", "correct": true},
+        {"id": 4, "answer": "Que la tabla tenga clave primaria.", "correct": false}
+      ]
+    },
+    {
+      "id": 41,
+      "question": "¿Cuál es el propósito del sistema de gestión 'CRM'?",
+      "answers": [
+        {"id": 1, "answer": "Gestionar recursos humanos y nóminas.", "correct": false},
+        {"id": 2, "answer": "Controlar inventario y rutas logísticas.", "correct": false},
+        {"id": 3, "answer": "Gestionar las relaciones con los clientes, ventas y marketing.", "correct": true},
+        {"id": 4, "answer": "Administrar documentos corporativos internos.", "correct": false}
+      ]
+    },
+    {
+      "id": 42,
+      "question": "Un sistema de información que gestiona las operaciones de un almacén (recepción, ubicación, preparación de pedidos) es un:",
+      "answers": [
+        {"id": 1, "answer": "CRM", "correct": false},
+        {"id": 2, "answer": "CMS", "correct": false},
+        {"id": 3, "answer": "BI", "correct": false},
+        {"id": 4, "answer": "WMS", "correct": true}
+      ]
+    },
+    {
+      "id": 43,
+      "question": "¿Cómo se llama al sistema que gestiona el ciclo de vida de un producto desde su diseño hasta su retirada (ej. Siemens Teamcenter)?",
+      "answers": [
+        {"id": 1, "answer": "PLM", "correct": true},
+        {"id": 2, "answer": "TMS", "correct": false},
+        {"id": 3, "answer": "DMS", "correct": false},
+        {"id": 4, "answer": "BPM", "correct": false}
+      ]
+    },
+    {
+      "id": 44,
+      "question": "En cuanto a integración, si integramos un ERP con un TPV (POS), ¿cuál suele ser el sistema principal (núcleo)?",
+      "answers": [
+        {"id": 1, "answer": "El TPV", "correct": false},
+        {"id": 2, "answer": "El ERP", "correct": true},
+        {"id": 3, "answer": "Ambos en paralelo", "correct": false},
+        {"id": 4, "answer": "El Cloud", "correct": false}
+      ]
+    },
+    {
+      "id": 45,
+      "question": "¿Qué metodología prioriza 'eliminar desperdicio', 'decisiones tardías' y optimización de flujo?",
+      "answers": [
+        {"id": 1, "answer": "Lean Software Development", "correct": true},
+        {"id": 2, "answer": "Scrum", "correct": false},
+        {"id": 3, "answer": "Cascada", "correct": false},
+        {"id": 4, "answer": "Modelo V", "correct": false}
+      ]
+    },
+    {
+      "id": 46,
+      "question": "Dentro de un entorno Scrum, el rol responsable de eliminar impedimentos y facilitar el proceso del equipo se llama:",
+      "answers": [
+        {"id": 1, "answer": "Tester", "correct": false},
+        {"id": 2, "answer": "Scrum Master", "correct": true},
+        {"id": 3, "answer": "Product Owner", "correct": false},
+        {"id": 4, "answer": "CEO", "correct": false}
+      ]
+    },
+    {
+      "id": 47,
+      "question": "En la evaluación de ofertas de proveedores TIC, ¿qué significa TCO?",
+      "answers": [
+        {"id": 1, "answer": "Total Cloud Options", "correct": false},
+        {"id": 2, "answer": "Time Cost Operation", "correct": false},
+        {"id": 3, "answer": "Coste Total de Propiedad (Total Cost of Ownership)", "correct": true},
+        {"id": 4, "answer": "Term of Condition Optimization", "correct": false}
+      ]
+    },
+    {
+      "id": 48,
+      "question": "¿Qué métrica arquitectónica mide la cantidad de trabajo que puede ser procesada por unidad de tiempo?",
+      "answers": [
+        {"id": 1, "answer": "Latencia", "correct": false},
+        {"id": 2, "answer": "Throughput", "correct": true},
+        {"id": 3, "answer": "Elasticidad", "correct": false},
+        {"id": 4, "answer": "MFA", "correct": false}
+      ]
+    },
+    {
+      "id": 49,
+      "question": "Un ataque informático que exige un rescate económico por liberar los datos encriptados es un:",
+      "answers": [
+        {"id": 1, "answer": "Phishing", "correct": false},
+        {"id": 2, "answer": "Ransomware", "correct": true},
+        {"id": 3, "answer": "Adware", "correct": false},
+        {"id": 4, "answer": "Spyware", "correct": false}
+      ]
+    },
+    {
+      "id": 50,
+      "question": "La capacidad de un sistema para escalar recursos dinámica y automáticamente en tiempo real según la demanda se denomina:",
+      "answers": [
+        {"id": 1, "answer": "Disponibilidad", "correct": false},
+        {"id": 2, "answer": "Tolerancia a fallos", "correct": false},
+        {"id": 3, "answer": "Elasticidad", "correct": true},
+        {"id": 4, "answer": "Particionamiento", "correct": false}
+      ]
+    }
+  ]
+}
