@@ -499,6 +499,816 @@
         {"id": 3, "answer": "Elasticidad", "correct": true},
         {"id": 4, "answer": "Particionamiento", "correct": false}
       ]
+    },
+    {
+      "id": 51,
+      "question": "Una empresa de comercio electrónico está buscando un nuevo proveedor para migrar su plataforma core de ventas a un entorno SaaS/Cloud. El comité de dirección tiene miedo de quedarse \"atrapado\" con un proveedor que bloquee los datos o que aplique tecnologías propietarias difíciles de migrar en el futuro. ¿Cuál es la estrategia o criterio clave que el arquitecto de sistemas debe aplicar estrictamente antes de firmar el contrato para mitigar este riesgo específico?",
+      "answers": [
+        {"id": 1, "answer": "Pedir una Prueba de Concepto (PoC) de rendimiento.", "correct": false},
+        {"id": 2, "answer": "Evaluar el grado de dependencia (Lock-in) y exigir cláusulas de Reversibilidad (Exit).", "correct": true},
+        {"id": 3, "answer": "Ejecutar una auditoría TCO de ciclo de vida completo.", "correct": false},
+        {"id": 4, "answer": "Realizar un Due Diligence de seguridad basado en ISO 27001.", "correct": false}
+      ]
+    },
+    {
+      "id": 52,
+      "question": "Una FinTech de banca digital que gestiona miles de transacciones financieras constantes cada minuto se encuentra diseñando su infraestructura de protección de datos. Debido a la criticidad del negocio, un incidente o caída del sistema no puede permitir pérdidas de datos superiores a unos pocos minutos, y el tiempo de recuperación operativa debe ser prácticamente inmediato. Según las prácticas estándar de continuidad, ¿qué configuración de copia de seguridad y objetivos de tiempo orientativos (RPO/RTO) se deben aplicar?",
+      "answers": [
+        {"id": 1, "answer": "Incrementales diarios + full semanal con un RPO de 24 horas.", "correct": false},
+        {"id": 2, "answer": "Copias completas periódicas + diferenciales con un RTO de 1 a 2 días.", "correct": false},
+        {"id": 3, "answer": "Backups continuos o casi continuos, replicación en tiempo real y un RPO de minutos.", "correct": true},
+        {"id": 4, "answer": "Copias inmutables (WORM) en soporte local con un RTO de prioridad baja.", "correct": false}
+      ]
+    },
+    {
+      "id": 53,
+      "question": "El administrador de sistemas de una asesoría jurídica detecta que un trabajador del área de marketing ha entrado a la oficina fuera de su horario laboral, se ha conectado con su portátil personal y ha intentado acceder a las carpetas de expedientes judiciales confidenciales que solo gestionan los abogados senior de la empresa. El sistema de seguridad ha bloqueado el acceso al instante por falta de permisos. ¿Qué principio específico de la ciberseguridad moderna (Zero Trust, según NIST) ha evitado que este usuario corporativo pudiera ver o alterar esta información sensible?",
+      "answers": [
+        {"id": 1, "answer": "Asumir que la brecha ya ha ocurrido (Assume Breach).", "correct": false},
+        {"id": 2, "answer": "Monitorización pasiva y análisis de logs históricos.", "correct": false},
+        {"id": 3, "answer": "Aplicar estrictamente el Mínimo Privilegio (Least Privilege).", "correct": true},
+        {"id": 4, "answer": "Verificación implícita basada en la antigüedad del trabajador.", "correct": false}
+      ]
+    },
+    {
+      "id": 54,
+      "question": "Una cadena de cines lanza la venta de entradas anticipadas para el estreno de la película más esperada del año. Durante la primera hora, el tráfico web se multiplica por 20 de forma repentina. La arquitectura basada en Cloud asigna de manera dinámica y automatizada más servidores virtuales a la web para evitar que el servicio caiga, volviéndolos a retirar cuando la demanda baja por la noche. ¿Qué concepto preciso del diseño de arquitectura TI se está aplicando en este caso práctico?",
+      "answers": [
+        {"id": 1, "answer": "Escalabilidad vertical basada en cambios de CPU y RAM.", "correct": false},
+        {"id": 2, "answer": "Elasticidad de recursos en tiempo real.", "correct": true},
+        {"id": 3, "answer": "Alta Disponibilidad (HA) por redundancia simple N+1.", "correct": false},
+        {"id": 4, "answer": "Tolerancia a fallos (Fault Tolerance) con tiempo de interrupción cero.", "correct": false}
+      ]
+    },
+    {
+      "id": 55,
+      "question": "Un hospital público utiliza un software médico muy antiguo adquirido hace 15 años para gestionar las fichas de los pacientes. Recientemente se ha aprobado una actualización del Reglamento General de Protección de Datos (RGPD) y del Esquema Nacional de Seguridad (ENS) que obliga a cifrar todos los datos en reposo y a utilizar doble factor de autenticación (MFA). El proveedor del software desapareció hace años y el código actual no admite estas mejoras. ¿Ante qué tipo de obsolescencia se encuentra el hospital y cuál es su riesgo principal inmediato?",
+      "answers": [
+        {"id": 1, "answer": "Obsolescencia Funcional; el riesgo es la limitación de la innovación corporativa.", "correct": false},
+        {"id": 2, "answer": "Obsolescencia Arquitectónica; el riesgo es la pérdida de velocidad de red.", "correct": false},
+        {"id": 3, "answer": "Obsolescencia Económica; el riesgo es el incremento de la deuda tecnológica y TCO.", "correct": false},
+        {"id": 4, "answer": "Obsolescencia Regulatoria o de cumplimiento; el riesgo son sanciones, litigios y daño reputacional.", "correct": true}
+      ]
+    },
+    {
+      "id": 56,
+      "question": "Una gran entidad bancaria europea con sucursales en España está diseñando su plan tecnológico anual para garantizar que sus infraestructuras digitales sean resilientes y capaces de soportar ciberataques graves o errores operativos a gran escala sin detener los servicios de pago a los ciudadanos. ¿Qué legislación de la Unión Europea regula de forma directa y obligatoria la ciberseguridad y la resiliencia operativa de los sistemas TIC de este sector financiero específico?",
+      "answers": [
+        {"id": 1, "answer": "Reglamento eIDAS.", "correct": false},
+        {"id": 2, "answer": "Ley General de Telecomunicaciones.", "correct": false},
+        {"id": 3, "answer": "Reglamento DORA.", "correct": true},
+        {"id": 4, "answer": "Ley de Servicios de la Sociedad de la Información (LSSI).", "correct": false}
+      ]
+    },
+    {
+      "id": 57,
+      "question": "El propietario de una zapatería quiere agilizar el proceso de venta en caja. Actualmente, el dependiente tiene que buscar y teclear manualmente el código de referencia de cada zapato en el ordenador, lo que hace que se formen largas colas. ¿Qué periférico de entrada es el más adecuado para conectar a la caja y resolver este problema al instante?",
+      "answers": [
+        {"id": 1, "answer": "Un altavoz (Altavoces)", "correct": false},
+        {"id": 2, "answer": "Un lector de códigos de barras (Lector CB)", "correct": true},
+        {"id": 3, "answer": "Una tableta gráfica (Tableta gráfica)", "correct": false},
+        {"id": 4, "answer": "Un plóter (Plotter)", "correct": false}
+      ]
+    },
+    {
+      "id": 58,
+      "question": "Un despacho de arquitectos nota que los ordenadores de su red funcionan muy lentos, se abren ventanas con publicidad constantemente y algunos archivos se abren solos. Sospechan que un trabajador descargó un archivo infectado de Internet por error. ¿Qué tipo de software malicioso se ha instalado en los ordenadores y qué programa deberían tener para eliminarlo?",
+      "answers": [
+        {"id": 1, "answer": "Adware / Se elimina con un Antivirus", "correct": true},
+        {"id": 2, "answer": "Blockchain / Se elimina con un Hipervisor", "correct": false},
+        {"id": 3, "answer": "API / Se elimina con un Router", "correct": false},
+        {"id": 4, "answer": "Buffer / Se elimina con un Centro de Soporte (Mesa de Ayuda)", "correct": false}
+      ]
+    },
+    {
+      "id": 59,
+      "question": "Una academia de idiomas tiene miles de documentos mezclados en el escritorio del ordenador principal (exámenes, facturas, matrículas de alumnos, etc.). La secretaria pierde mucho tiempo buscando los archivos de cada grupo. ¿Qué estructura básica del sistema de archivos permite clasificar y ordenar de forma visual estos archivos separándolos de manera ordenada?",
+      "answers": [
+        {"id": 1, "answer": "El procesador cuántico (Cuántico Procesador)", "correct": false},
+        {"id": 2, "answer": "Las carpetas o directorios (Carpeta / Directorio)", "correct": true},
+        {"id": 3, "answer": "Las operaciones lógicas AND / OR", "correct": false},
+        {"id": 4, "answer": "Las métricas MTTR y MTBF", "correct": false}
+      ]
+    },
+    {
+      "id": 60,
+      "question": "En una empresa de transporte de mercancías, los dependientes se quejan de que cuando la impresora se estropea o falla el correo electrónico, envían mensajes de WhatsApp al técnico de TI de la empresa, pero este a menudo se olvida o tarda días en responder porque recibe muchos mensajes mezclados. ¿Qué servicio o departamento organizado se debe implementar para registrar, priorizar y resolver estos fallos técnicos correctamente?",
+      "answers": [
+        {"id": 1, "answer": "Un comité de dirección (Comité de Dirección)", "correct": false},
+        {"id": 2, "answer": "Un entorno de preproducción (Preproducción)", "correct": false},
+        {"id": 3, "answer": "Un servicio de soporte o mesa de ayuda (Centro de Soporte / Mesa de Ayuda)", "correct": true},
+        {"id": 4, "answer": "Un modelo en cascada (Modelo en Cascada)", "correct": false}
+      ]
+    },
+    {
+      "id": 61,
+      "question": "Una empresa de fabricación de muebles quiere lanzar una nueva línea de sillas de oficina. Para que todo el equipo sepa qué tareas se deben hacer, quién es el responsable y cuál es la fecha límite de cada fase (diseño, pruebas, fabricación), el jefe de proyecto necesita dibujar un calendario de barras temporal. ¿Cómo se llama esta representación gráfica de las actividades a lo largo del tiempo?",
+      "answers": [
+        {"id": 1, "answer": "Un log de registro de base de datos", "correct": false},
+        {"id": 2, "answer": "Un diccionario de datos (Diccionario)", "correct": false},
+        {"id": 3, "answer": "Un cronograma", "correct": true},
+        {"id": 4, "answer": "Un algoritmo", "correct": false}
+      ]
+    },
+    {
+      "id": 62,
+      "question": "Durante una campaña publicitaria, tres diseñadores gráficos de una agencia necesitan redactar un documento de texto con las ideas de la campaña. Como dos de ellos trabajan desde casa, necesitan que el documento esté en Internet y que los tres puedan escribir y corregirlo al mismo tiempo sin tener que enviarse archivos por correo. ¿Cuál es la herramienta web ideal para hacer este trabajo colaborativo en línea?",
+      "answers": [
+        {"id": 1, "answer": "Zabbix", "correct": false},
+        {"id": 2, "answer": "Google Docs", "correct": true},
+        {"id": 3, "answer": "FreeDOS", "correct": false},
+        {"id": 4, "answer": "MySQL", "correct": false}
+      ]
+    },
+    {
+      "id": 63,
+      "question": "Un restaurante familiar utiliza un ordenador central para apuntar los pedidos, registrar las reservas y llevar la contabilidad. El propietario sabe que si el disco duro se rompe o hay una subida de tensión, podría perder toda la información del negocio para siempre. ¿Qué proceso debe realizar periódicamente para duplicar los datos y poder recuperarlos en caso de fallo?",
+      "answers": [
+        {"id": 1, "answer": "Una instalación de un Proxy", "correct": false},
+        {"id": 2, "answer": "Una copia de seguridad (Backup / Copia de Seguridad)", "correct": true},
+        {"id": 3, "answer": "Un proceso de encriptación (Encriptación)", "correct": false},
+        {"id": 4, "answer": "Una fragmentación de red (Subred)", "correct": false}
+      ]
+    },
+    {
+      "id": 64,
+      "question": "Un programador está diseñando la página web de una tienda de ropa. A la hora de crear el formulario de registro, necesita configurar un campo donde el sistema solo tenga que guardar si el cliente desea recibir publicidad o no (es decir, solo hay dos opciones posibles: Sí / Verdadero o No / Falso). ¿Cuál es el tipo de dato más sencillo y exacto que se debe utilizar para este campo?",
+      "answers": [
+        {"id": 1, "answer": "Decimal", "correct": false},
+        {"id": 2, "answer": "Booleano", "correct": true},
+        {"id": 3, "answer": "Cadena / String", "correct": false},
+        {"id": 4, "answer": "Long", "correct": false}
+      ]
+    },
+    {
+      "id": 65,
+      "question": "Una oficina nueva acaba de contratar Internet y ha comprado 10 ordenadores de sobremesa para sus administrativos. Para que todos los ordenadores puedan navegar por la red, compartir archivos y enviar documentos a la impresora de la empresa, deben conectarse entre ellos formando una red local. ¿Cómo se llama este tipo de red que conecta dispositivos dentro de un área limitada como una oficina?",
+      "answers": [
+        {"id": 1, "answer": "Red WAN", "correct": false},
+        {"id": 2, "answer": "Red LAN", "correct": true},
+        {"id": 3, "answer": "REST API", "correct": false},
+        {"id": 4, "answer": "Big Data", "correct": false}
+      ]
+    },
+    {
+      "id": 66,
+      "question": "Una cadena de supermercados quiere evitar que personas ajenas a la empresa o cajeros no autorizados puedan entrar al ordenador de la caja central del almacén. Para ello, obligan a cada trabajador a poner su dedo sobre un lector de huellas antes de poder abrir el sistema. ¿Cómo se llama este proceso de verificación de la identidad de un usuario dentro de la seguridad informática?",
+      "answers": [
+        {"id": 1, "answer": "Automatización", "correct": false},
+        {"id": 2, "answer": "Normalización", "correct": false},
+        {"id": 3, "answer": "Autenticación", "correct": true},
+        {"id": 4, "answer": "Optimización", "correct": false}
+      ]
+    },
+    {
+      "id": 67,
+      "question": "Una startup tecnológica está diseñando un sistema de Inteligencia Artificial para analizar el historial médico de miles de pacientes. El arquitecto de datos necesita almacenar variables médicas que cambian constantemente (constantes vitales en tiempo real), imágenes de radiografías (datos no estructurados con metadatos) y documentos de texto libre con las notas de los doctores. Además, el volumen de datos inicial estimado ya supera los 40 TB. Teniendo en cuenta la naturaleza de los datos y los parámetros del glosario, ¿cuál es la combinación de tecnología de base de datos y tipo de estructura de datos más adecuada para el proyecto?",
+      "answers": [
+        {"id": 1, "answer": "Base de datos Relacional tradicional con datos altamente Estructurados.", "correct": false},
+        {"id": 2, "answer": "Base de datos Jerárquica basada en árboles con datos Nominales.", "correct": false},
+        {"id": 3, "answer": "Base de datos NoSQL (Multimodelo o Documental) capaz de gestionar datos No Estructurados.", "correct": true},
+        {"id": 4, "answer": "Base de datos Columnar pura optimizada exclusivamente para datos Escalares.", "correct": false}
+      ]
+    },
+    {
+      "id": 68,
+      "question": "En una empresa de seguros, el departamento de marketing ha lanzado una campaña utilizando datos de clientes que contenían duplicados y direcciones de correo electrónico erróneas, lo que ha provocado pérdidas económicas. El Comité TI decide revisar la organización para asignar responsabilidades claras: necesitan un perfil de negocio que defina las políticas de uso de la información, un perfil técnico que se encargue de la calidad y limpieza de estos datos en el día a día, y un perfil de ingeniería que construya las tuberías (pipelines) de datos. Según el marco de gobernanza de datos de tu glosario, ¿qué tres roles exactos se deben encargar de estas funciones respectivamente?",
+      "answers": [
+        {"id": 1, "answer": "Data User, Data Custodian y Data Architect.", "correct": false},
+        {"id": 2, "answer": "Data Owner, Data Steward y Data Engineer.", "correct": true},
+        {"id": 3, "answer": "Data Architect, Data Custodian y CIO.", "correct": false},
+        {"id": 4, "answer": "Analista Funcional, Administrador de Bases de Datos y Data User.", "correct": false}
+      ]
+    },
+    {
+      "id": 69,
+      "question": "Una plataforma de reservas de vuelos necesita conectar su sistema central con los sistemas externos de diferentes aerolíneas. El arquitecto de software quiere diseñar una solución de alto rendimiento donde un servidor pueda ejecutar directamente procedimientos o funciones en otro sistema remoto de forma muy rápida. Además, para la comunicación interna de los servicios de la plataforma, requiere que un componente envíe datos de manera completamente automática hacia una URL o servicio externo solo cuando se produzca el evento de \"reserva confirmada\". ¿Qué dos tecnologías o mecanismos de integración se están describiendo en este escenario?",
+      "answers": [
+        {"id": 1, "answer": "gRPC (o RPC) para la comunicación de alto rendimiento, y Webhook para el envío automático basado en eventos.", "correct": true},
+        {"id": 2, "answer": "SOAP para el rendimiento de procedimientos remotos, y OpenAPI para las alertas automáticas.", "correct": false},
+        {"id": 3, "answer": "GraphAPI para la ejecución remota, y FTP para la respuesta de eventos.", "correct": false},
+        {"id": 4, "answer": "REST API basada en recursos web, y un bus de servicios ESB pasivo.", "correct": false}
+      ]
+    },
+    {
+      "id": 70,
+      "question": "El departamento legal de una multinacional textil exige al equipo de TI que las copias de seguridad de las escrituras de la empresa se conserven para siempre, que los libros de contabilidad se guarden exactamente durante 6 años, y que se asegure que ninguno de estos archivos históricos pueda ser modificado, borrado o alterado por ningún usuario (incluyendo los administradores), ni siquiera en caso de recibir un ataque de ciberseguridad. ¿Qué combinación de política de copias de seguridad y tipo de soporte cumple estrictamente con estos requisitos legales y temporales?",
+      "answers": [
+        {"id": 1, "answer": "Copias incrementales diarias en un servidor virtual compartido en la red local.", "correct": false},
+        {"id": 2, "answer": "Copias inmutables (tecnología WORM como DVD/discos protegidos) almacenadas fuera de la empresa (offline).", "correct": true},
+        {"id": 3, "answer": "Copias diferenciales semanales guardadas en un entorno de staging o preproducción.", "correct": false},
+        {"id": 4, "answer": "Instantáneas (snapshots) rápidas diarias replicadas en un clúster en memoria RAM.", "correct": false}
+      ]
+    },
+    {
+      "id": 71,
+      "question": "El equipo de DevOps de una plataforma de contenidos en streaming está evaluando por qué el sistema se colapsa cuando hay un partido de fútbol en directo. Durante la auditoría técnica, miden que el tiempo medio que tarda el sistema en responder una solicitud es demasiado alto, que la cantidad de trabajo procesado por segundo ha llegado al límite de la infraestructura y que los servidores de almacenamiento SSD están saturados en las operaciones de entrada y salida por segundo. ¿Cuáles son las tres métricas o conceptos técnicos exactos que el equipo está analizando para medir este rendimiento?",
+      "answers": [
+        {"id": 1, "answer": "MTBF, % Uptime y Ancho de banda.", "correct": false},
+        {"id": 2, "answer": "Latencia, Throughput (u operaciones por segundo) e IOPS.", "correct": true},
+        {"id": 3, "answer": "RTO, RPO y Capacidad de memoria RAM.", "correct": false},
+        {"id": 4, "answer": "Resiliencia, TCO y Ciclo de vida del dato.", "correct": false}
+      ]
+    },
+    {
+      "id": 72,
+      "question": "Una empresa de paquetería y logística necesita optimizar las rutas diarias de sus camiones de reparto para ahorrar combustible y tiempo. ¿Qué sistema de información es el más adecuado para este propósito específico?",
+      "answers": [
+        {"id": 1, "answer": "WMS (Warehouse Management System)", "correct": false},
+        {"id": 2, "answer": "CRM (Customer Relationship Management)", "correct": false},
+        {"id": 3, "answer": "TMS (Transportation Management System)", "correct": true},
+        {"id": 4, "answer": "ERP (Enterprise Resource Planning)", "correct": false}
+      ]
+    },
+    {
+      "id": 73,
+      "question": "Un pequeño supermercado de barrio busca un sistema sencillo para cobrar a los clientes en la caja, imprimir tickets y llevar un control básico de los productos vendidos. ¿Qué sistema necesita?",
+      "answers": [
+        {"id": 1, "answer": "SCM (Supply Chain Management)", "correct": false},
+        {"id": 2, "answer": "POS / TPV (Point of Sale)", "correct": true},
+        {"id": 3, "answer": "BPM (Business Process Management)", "correct": false},
+        {"id": 4, "answer": "EAM (Enterprise Asset Management)", "correct": false}
+      ]
+    },
+    {
+      "id": 74,
+      "question": "Un fabricante de automóviles quiere gestionar todo el ciclo de vida de un nuevo motor, desde los primeros bocetos de diseño e ingeniería hasta su fabricación y eventual retirada del mercado. ¿Qué sistema es el indicado?",
+      "answers": [
+        {"id": 1, "answer": "PLM (Product Lifecycle Management)", "correct": true},
+        {"id": 2, "answer": "DMS (Document Management System)", "correct": false},
+        {"id": 3, "answer": "HCM (Human Capital Management)", "correct": false},
+        {"id": 4, "answer": "CMS (Content Management System)", "correct": false}
+      ]
+    },
+    {
+      "id": 75,
+      "question": "Una consultora multinacional con 5,000 empleados necesita una plataforma centralizada para gestionar nóminas, evaluar el desempeño, planificar vacaciones y coordinar la formación del personal. ¿Qué sistema empresarial resolvería esto?",
+      "answers": [
+        {"id": 1, "answer": "CRM (Customer Relationship Management)", "correct": false},
+        {"id": 2, "answer": "HCM / HRM (Human Resources Management)", "correct": true},
+        {"id": 3, "answer": "ERP (Enterprise Resource Planning)", "correct": false},
+        {"id": 4, "answer": "WMS (Warehouse Management System)", "correct": false}
+      ]
+    },
+    {
+      "id": 76,
+      "question": "Una agencia inmobiliaria necesita hacer seguimiento de sus clientes potenciales (leads), gestionar oportunidades de venta de pisos y automatizar campañas de email marketing. ¿Cuál es el sistema ideal?",
+      "answers": [
+        {"id": 1, "answer": "BI (Business Intelligence)", "correct": false},
+        {"id": 2, "answer": "CRM (Customer Relationship Management)", "correct": true},
+        {"id": 3, "answer": "SCM (Supply Chain Management)", "correct": false},
+        {"id": 4, "answer": "BPM (Business Process Management)", "correct": false}
+      ]
+    },
+    {
+      "id": 77,
+      "question": "Una multinacional como Amazon necesita coordinar de forma global su red de proveedores, fábricas, almacenes y transportistas para asegurar que los productos fluyan eficientemente hasta el cliente final. ¿Qué sistema coordina todo este flujo macro?",
+      "answers": [
+        {"id": 1, "answer": "SCM (Supply Chain Management)", "correct": true},
+        {"id": 2, "answer": "POS (Point of Sale)", "correct": false},
+        {"id": 3, "answer": "DMS (Document Management System)", "correct": false},
+        {"id": 4, "answer": "CMS (Content Management System)", "correct": false}
+      ]
+    },
+    {
+      "id": 78,
+      "question": "Un periódico digital necesita una plataforma donde sus editores y periodistas puedan redactar, formatear y publicar noticias diariamente en su página web sin necesidad de saber programar. ¿Qué sistema utilizan?",
+      "answers": [
+        {"id": 1, "answer": "EAM (Enterprise Asset Management)", "correct": false},
+        {"id": 2, "answer": "BPM (Business Process Management)", "correct": false},
+        {"id": 3, "answer": "CMS (Content Management System)", "correct": true},
+        {"id": 4, "answer": "PLM (Product Lifecycle Management)", "correct": false}
+      ]
+    },
+    {
+      "id": 79,
+      "question": "Un importante bufete de abogados tiene millones de folios en papel y decide digitalizarlos. Necesitan un sistema para buscar rápidamente expedientes, gestionar versiones y controlar quién aprueba cada contrato legal. ¿Qué sistema es el adecuado?",
+      "answers": [
+        {"id": 1, "answer": "DMS (Document Management System)", "correct": true},
+        {"id": 2, "answer": "TMS (Transportation Management System)", "correct": false},
+        {"id": 3, "answer": "WMS (Warehouse Management System)", "correct": false},
+        {"id": 4, "answer": "HCM (Human Capital Management)", "correct": false}
+      ]
+    },
+    {
+      "id": 80,
+      "question": "Una compañía energética tiene miles de turbinas eólicas físicas desplegadas por el país y necesita un sistema para programar su mantenimiento, controlar sus reparaciones y gestionar el valor de esta infraestructura. ¿Qué sistema es especialista en esto?",
+      "answers": [
+        {"id": 1, "answer": "EAM (Enterprise Asset Management)", "correct": true},
+        {"id": 2, "answer": "CRM (Customer Relationship Management)", "correct": false},
+        {"id": 3, "answer": "SCM (Supply Chain Management)", "correct": false},
+        {"id": 4, "answer": "BI (Business Intelligence)", "correct": false}
+      ]
+    },
+    {
+      "id": 81,
+      "question": "Una plataforma de streaming (ej. Netflix) quiere consumir datos de todos sus otros sistemas para crear paneles visuales (dashboards) que ayuden a los directivos a predecir qué series tendrán éxito el próximo año. ¿Qué tecnología están utilizando?",
+      "answers": [
+        {"id": 1, "answer": "BI (Business Intelligence)", "correct": true},
+        {"id": 2, "answer": "BPM (Business Process Management)", "correct": false},
+        {"id": 3, "answer": "DMS (Document Management System)", "correct": false},
+        {"id": 4, "answer": "POS (Point of Sale)", "correct": false}
+      ]
+    },
+    {
+      "id": 82,
+      "question": "Una gran empresa textil busca unificar sus departamentos financieros, de contabilidad, producción y compras en un núcleo de software único y centralizado para evitar duplicidades. ¿Qué sistema corporativo deben implementar?",
+      "answers": [
+        {"id": 1, "answer": "CMS (Content Management System)", "correct": false},
+        {"id": 2, "answer": "CRM (Customer Relationship Management)", "correct": false},
+        {"id": 3, "answer": "ERP (Enterprise Resource Planning)", "correct": true},
+        {"id": 4, "answer": "TMS (Transportation Management System)", "correct": false}
+      ]
+    },
+    {
+      "id": 83,
+      "question": "Un operador logístico posee una nave industrial gigante. Necesita un software que le diga a los operarios en qué pasillo y estantería exacta colocar los palets recibidos y de dónde extraerlos para preparar pedidos. ¿Qué sistema cubre esta necesidad?",
+      "answers": [
+        {"id": 1, "answer": "WMS (Warehouse Management System)", "correct": true},
+        {"id": 2, "answer": "PLM (Product Lifecycle Management)", "correct": false},
+        {"id": 3, "answer": "HCM (Human Capital Management)", "correct": false},
+        {"id": 4, "answer": "BPM (Business Process Management)", "correct": false}
+      ]
+    },
+    {
+      "id": 84,
+      "question": "Un banco sigue utilizando un sistema central programado en COBOL de los años 80. Sigue siendo crítico para las operaciones diarias, pero es extremadamente difícil de mantener y no se integra bien con las nuevas apps móviles. ¿Cómo se clasifica este sistema?",
+      "answers": [
+        {"id": 1, "answer": "Shadow IT", "correct": false},
+        {"id": 2, "answer": "CaaS (Containers as a Service)", "correct": false},
+        {"id": 3, "answer": "Sistema Legado", "correct": true},
+        {"id": 4, "answer": "Serverless", "correct": false}
+      ]
+    },
+    {
+      "id": 85,
+      "question": "Una empresa adquiere un ERP, pero decide contratar a programadores para alterar el código fuente original y crear un módulo a medida que se ajuste exactamente a sus procesos únicos. A esta práctica se le denomina:",
+      "answers": [
+        {"id": 1, "answer": "Configuración", "correct": false},
+        {"id": 2, "answer": "Parametrización", "correct": false},
+        {"id": 3, "answer": "Personalización", "correct": true},
+        {"id": 4, "answer": "Auditoría de cumplimiento", "correct": false}
+      ]
+    },
+    {
+      "id": 86,
+      "question": "El hospital provincial detecta una fuga masiva de historiales clínicos. ¿Qué rol directivo es el principal responsable de haber definido y supervisado la estrategia de seguridad de la información para evitar esto?",
+      "answers": [
+        {"id": 1, "answer": "CIO (Chief Information Officer)", "correct": false},
+        {"id": 2, "answer": "CTO (Chief Technology Officer)", "correct": false},
+        {"id": 3, "answer": "CDO (Chief Data Officer)", "correct": false},
+        {"id": 4, "answer": "CISO (Chief Information Security Officer)", "correct": true}
+      ]
+    },
+    {
+      "id": 87,
+      "question": "Una cadena de supermercados quiere monetizar la inmensa cantidad de información que recopila de las tarjetas de fidelización creando un portal de analítica de tendencias. ¿Quién lidera estratégicamente el valor y gobernanza de este dato?",
+      "answers": [
+        {"id": 1, "answer": "CDO (Chief Data Officer)", "correct": true},
+        {"id": 2, "answer": "CISO (Chief Information Security Officer)", "correct": false},
+        {"id": 3, "answer": "CTO (Chief Technology Officer)", "correct": false},
+        {"id": 4, "answer": "Data Steward", "correct": false}
+      ]
+    },
+    {
+      "id": 88,
+      "question": "La dirección general de una aerolínea quiere redefinir sus procesos internos de negocio y necesita a alguien que se encargue de alinear todos los sistemas de información corporativos con esta nueva estrategia. ¿A quién se le asigna esta responsabilidad?",
+      "answers": [
+        {"id": 1, "answer": "CIO (Chief Information Officer)", "correct": true},
+        {"id": 2, "answer": "CISO (Chief Information Security Officer)", "correct": false},
+        {"id": 3, "answer": "CTO (Chief Technology Officer)", "correct": false},
+        {"id": 4, "answer": "Data Custodian", "correct": false}
+      ]
+    },
+    {
+      "id": 89,
+      "question": "Una startup va a crear una aplicación móvil revolucionaria basada en Inteligencia Artificial. Necesitan decidir qué frameworks de programación, arquitectura técnica y plataformas en la nube utilizar. ¿Qué rol lidera estas decisiones puramente tecnológicas?",
+      "answers": [
+        {"id": 1, "answer": "CIO (Chief Information Officer)", "correct": false},
+        {"id": 2, "answer": "CTO (Chief Technology Officer)", "correct": true},
+        {"id": 3, "answer": "CDO (Chief Data Officer)", "correct": false},
+        {"id": 4, "answer": "Analista Funcional", "correct": false}
+      ]
+    },
+    {
+      "id": 90,
+      "question": "Una tienda de electrónica online experimenta un pico brutal de tráfico de usuarios durante el 'Black Friday'. Sus servidores en la nube detectan la carga y automáticamente instancian más recursos en tiempo real para no caerse, reduciéndolos de nuevo al día siguiente. Esto es un ejemplo de:",
+      "answers": [
+        {"id": 1, "answer": "HA (High Availability)", "correct": false},
+        {"id": 2, "answer": "Tolerancia a fallos", "correct": false},
+        {"id": 3, "answer": "Elasticidad", "correct": true},
+        {"id": 4, "answer": "Desacoplamiento", "correct": false}
+      ]
+    },
+    {
+      "id": 91,
+      "question": "Un banco internacional diseña su infraestructura duplicando componentes críticos (servidores, redes, discos en N+1) para asegurar que el sistema siga accesible y minimice cualquier interrupción, incluso si un equipo físico se quema. Este diseño arquitectónico busca garantizar la:",
+      "answers": [
+        {"id": 1, "answer": "HA (High Availability)", "correct": true},
+        {"id": 2, "answer": "Elasticidad", "correct": false},
+        {"id": 3, "answer": "Observabilidad", "correct": false},
+        {"id": 4, "answer": "Consistencia", "correct": false}
+      ]
+    },
+    {
+      "id": 92,
+      "question": "Un equipo de desarrolladores quiere subir el código de su nueva aplicación web y que funcione inmediatamente sin tener que instalar sistemas operativos ni gestionar la infraestructura subyacente. ¿Qué modelo de nube deberían contratar?",
+      "answers": [
+        {"id": 1, "answer": "IaaS (Infrastructure as a Service)", "correct": false},
+        {"id": 2, "answer": "PaaS (Platform as a Service)", "correct": true},
+        {"id": 3, "answer": "SaaS (Software as a Service)", "correct": false},
+        {"id": 4, "answer": "BaaS (Backend as a Service)", "correct": false}
+      ]
+    },
+    {
+      "id": 93,
+      "question": "Una pequeña empresa no quiere instalar servidores de correo ni comprar licencias físicas de Office. Deciden suscribirse a Microsoft 365, accediendo a todo a través de Internet pagando una cuota mensual por usuario. Este modelo se conoce como:",
+      "answers": [
+        {"id": 1, "answer": "SaaS (Software as a Service)", "correct": true},
+        {"id": 2, "answer": "PaaS (Platform as a Service)", "correct": false},
+        {"id": 3, "answer": "IaaS (Infrastructure as a Service)", "correct": false},
+        {"id": 4, "answer": "CaaS (Containers as a Service)", "correct": false}
+      ]
+    },
+    {
+      "id": 94,
+      "question": "Un desarrollador crea un script que agrega una marca de agua a una imagen. Quiere que este código se ejecute en la nube SÓLO cuando un cliente sube una foto, cobrándole únicamente por los milisegundos de ejecución (modelo serverless). Esto es un ejemplo de:",
+      "answers": [
+        {"id": 1, "answer": "IaaS (Infrastructure as a Service)", "correct": false},
+        {"id": 2, "answer": "PaaS (Platform as a Service)", "correct": false},
+        {"id": 3, "answer": "FaaS (Function as a Service)", "correct": true},
+        {"id": 4, "answer": "SaaS (Software as a Service)", "correct": false}
+      ]
+    },
+    {
+      "id": 95,
+      "question": "Una administración pública encarga un sistema informático muy rígido. Exigen que los requisitos estén documentados al 100% y cerrados antes de empezar, y el código no se programará hasta que el diseño esté completamente validado. ¿Qué modelo de ciclo de vida están usando?",
+      "answers": [
+        {"id": 1, "answer": "Scrum", "correct": false},
+        {"id": 2, "answer": "Modelo en Cascada", "correct": true},
+        {"id": 3, "answer": "Kanban", "correct": false},
+        {"id": 4, "answer": "XP (Extreme Programming)", "correct": false}
+      ]
+    },
+    {
+      "id": 96,
+      "question": "Una startup necesita lanzar un producto innovador pero sus requisitos cambian cada semana. Deciden trabajar en iteraciones cortas ('Sprints') de 2 semanas, entregando valor frecuentemente y haciendo reuniones diarias ('Daily'). ¿Qué marco están aplicando?",
+      "answers": [
+        {"id": 1, "answer": "Scrum", "correct": true},
+        {"id": 2, "answer": "Modelo en Cascada", "correct": false},
+        {"id": 3, "answer": "Modelo en V", "correct": false},
+        {"id": 4, "answer": "Lean Software Development", "correct": false}
+      ]
+    },
+    {
+      "id": 97,
+      "question": "En un hospital, el sistema oficial de comunicación es lento. Como resultado, varios médicos han empezado a usar sus cuentas personales de WhatsApp para enviarse radiografías y datos clínicos de pacientes sin permiso del departamento de TI. Esta práctica se denomina:",
+      "answers": [
+        {"id": 1, "answer": "Cloud Computing", "correct": false},
+        {"id": 2, "answer": "Shadow IT", "correct": true},
+        {"id": 3, "answer": "Edge Computing", "correct": false},
+        {"id": 4, "answer": "Due Diligence", "correct": false}
+      ]
+    },
+    {
+      "id": 98,
+      "question": "El contable de una empresa recibe un correo electrónico urgente, aparentemente de su banco, pidiéndole que haga clic en un enlace e introduzca su contraseña para verificar su cuenta. En realidad, es una web falsa diseñada para robar sus credenciales. ¿Qué tipo de ataque es?",
+      "answers": [
+        {"id": 1, "answer": "Ransomware", "correct": false},
+        {"id": 2, "answer": "Spyware", "correct": false},
+        {"id": 3, "answer": "Adware", "correct": false},
+        {"id": 4, "answer": "Phishing", "correct": true}
+      ]
+    },
+    {
+      "id": 99,
+      "question": "Un colegio sufre un ciberataque. Al encender los ordenadores, descubren que todos los expedientes de los alumnos han sido encriptados y aparece una pantalla exigiendo un pago en criptomonedas para enviarles la clave de desbloqueo. Esto es un ataque de:",
+      "answers": [
+        {"id": 1, "answer": "Ransomware", "correct": true},
+        {"id": 2, "answer": "Phishing", "correct": false},
+        {"id": 3, "answer": "DDoS (Distributed Denial of Service)", "correct": false},
+        {"id": 4, "answer": "Zero Trust", "correct": false}
+      ]
+    },
+    {
+      "id": 100,
+      "question": "El comité de riesgos de un banco establece que, en caso de que ocurra un incendio en su centro de datos principal, el servicio a los clientes no puede permanecer caído e inoperativo por más de 4 horas. Este objetivo de tiempo se conoce por sus siglas como:",
+      "answers": [
+        {"id": 1, "answer": "RPO (Recovery Point Objective)", "correct": false},
+        {"id": 2, "answer": "RTO (Recovery Time Objective)", "correct": true},
+        {"id": 3, "answer": "SLA (Service Level Agreement)", "correct": false},
+        {"id": 4, "answer": "MTBF (Mean Time Between Failures)", "correct": false}
+      ]
+    },
+    {
+      "id": 101,
+      "question": "El mismo banco determina que, ante un fallo catastrófico, sus políticas de copias de seguridad deben asegurar que como máximo solo se pierdan los últimos 15 minutos de transacciones de los clientes. Esta métrica de tolerancia a pérdida de datos se denomina:",
+      "answers": [
+        {"id": 1, "answer": "RPO (Recovery Point Objective)", "correct": true},
+        {"id": 2, "answer": "RTO (Recovery Time Objective)", "correct": false},
+        {"id": 3, "answer": "IOPS (Input/Output Operations Per Second)", "correct": false},
+        {"id": 4, "answer": "TCO (Total Cost of Ownership)", "correct": false}
+      ]
+    },
+    {
+      "id": 102,
+      "question": "Para proteger el acceso a un sistema crítico, la empresa exige que los empleados introduzcan su contraseña habitual y, seguidamente, un código numérico temporal enviado a su teléfono móvil. Este proceso de seguridad se engloba dentro de la:",
+      "answers": [
+        {"id": 1, "answer": "Encriptación", "correct": false},
+        {"id": 2, "answer": "Autorización", "correct": false},
+        {"id": 3, "answer": "Trazabilidad", "correct": false},
+        {"id": 4, "answer": "MFA (Multi-Factor Authentication)", "correct": true}
+      ]
+    },
+    {
+      "id": 103,
+      "question": "Un arquitecto de seguridad diseña la red interna asumiendo que los atacantes ya podrían estar dentro. Decide que un contable sólo tendrá acceso a las carpetas de finanzas y durante sus horas de trabajo, denegándole acceso a todo lo demás. ¿Qué principio de Zero Trust está aplicando?",
+      "answers": [
+        {"id": 1, "answer": "Asumir brecha", "correct": false},
+        {"id": 2, "answer": "Mínimo privilegio", "correct": true},
+        {"id": 3, "answer": "Verificar explícitamente", "correct": false},
+        {"id": 4, "answer": "Redundancia N+1", "correct": false}
+      ]
+    },
+    {
+      "id": 104,
+      "question": "Una firma de auditoría necesita almacenar los libros contables de sus clientes de hace 6 años. La ley exige que este almacenamiento sea imposible de borrar, modificar o reescribir por nadie para garantizar su validez legal. ¿Qué tecnología o política de backup usarán?",
+      "answers": [
+        {"id": 1, "answer": "NAS (Network Attached Storage)", "correct": false},
+        {"id": 2, "answer": "Snapshots", "correct": false},
+        {"id": 3, "answer": "WORM (Write Once, Read Many)", "correct": true},
+        {"id": 4, "answer": "Copias diferenciales locales", "correct": false}
+      ]
+    },
+    {
+      "id": 105,
+      "question": "Una pasarela de pagos necesita informar al ERP de un cliente en el instante exacto en que una tarjeta ha sido cobrada con éxito. Para ello, el sistema de pagos envía los datos automáticamente a una URL del cliente al ocurrir el evento. Este mecanismo es un:",
+      "answers": [
+        {"id": 1, "answer": "Proxy", "correct": false},
+        {"id": 2, "answer": "Webhook", "correct": true},
+        {"id": 3, "answer": "FTP (File Transfer Protocol)", "correct": false},
+        {"id": 4, "answer": "Balanceador de carga", "correct": false}
+      ]
+    },
+    {
+      "id": 106,
+      "question": "Una organización va a contratar un proveedor SaaS. El contrato exige cláusulas para exportar todas las bases de datos en formatos abiertos estándar si deciden irse a un competidor en el futuro. ¿Qué riesgo principal están intentando mitigar?",
+      "answers": [
+        {"id": 1, "answer": "Obsolescencia funcional", "correct": false},
+        {"id": 2, "answer": "Shadow IT", "correct": false},
+        {"id": 3, "answer": "Dependencia del proveedor", "correct": true},
+        {"id": 4, "answer": "Brecha de ciberseguridad", "correct": false}
+      ]
+    },
+    {
+      "id": 107,
+      "question": "Al analizar la base de datos de clientes, el administrador se da cuenta de que el mismo cliente con el DNI '12345678A' aparece en dos registros distintos: uno como 'Juan Pérez' y otro como 'J. Pérez'. ¿Qué criterio fundamental de la calidad del dato está fallando aquí?",
+      "answers": [
+        {"id": 1, "answer": "Unicidad", "correct": true},
+        {"id": 2, "answer": "Vigencia", "correct": false},
+        {"id": 3, "answer": "Coherencia", "correct": false},
+        {"id": 4, "answer": "Integridad", "correct": false}
+      ]
+    },
+    {
+      "id": 108,
+      "question": "Una hoja de cálculo recoge fechas de nacimiento de empleados. Algunas están en formato europeo (DD/MM/AAAA) y otras en formato americano (MM/DD/AAAA). Esto dificulta el procesamiento automático. ¿Qué aspecto de la calidad del dato se debe corregir?",
+      "answers": [
+        {"id": 1, "answer": "Fiabilidad", "correct": false},
+        {"id": 2, "answer": "Normalización", "correct": true},
+        {"id": 3, "answer": "Unicidad", "correct": false},
+        {"id": 4, "answer": "Vigencia", "correct": false}
+      ]
+    },
+    {
+      "id": 109,
+      "question": "En el sistema de gestión de un hospital, un paciente aparece con una fecha de alta médica que es un mes anterior a su fecha de ingreso por urgencias. ¿Qué propiedad de calidad del dato se ha violado en este registro al ser lógicamente imposible?",
+      "answers": [
+        {"id": 1, "answer": "Coherencia", "correct": true},
+        {"id": 2, "answer": "Integridad", "correct": false},
+        {"id": 3, "answer": "Normalización", "correct": false},
+        {"id": 4, "answer": "Fiabilidad", "correct": false}
+      ]
+    },
+    {
+      "id": 110,
+      "question": "Una fábrica utiliza miles de cámaras que graban videos y capturan imágenes continuamente para que un algoritmo de IA detecte defectos en los productos. ¿A qué tipo de estructura de datos pertenecen estos videos e imágenes?",
+      "answers": [
+        {"id": 1, "answer": "Datos Estructurados", "correct": false},
+        {"id": 2, "answer": "Datos Semiestructurados", "correct": false},
+        {"id": 3, "answer": "Datos No Estructurados", "correct": true},
+        {"id": 4, "answer": "Datos Escalares", "correct": false}
+      ]
+    },
+    {
+      "id": 111,
+      "question": "Un fabricante de automóviles ha creado un modelo informático que replica exactamente en 3D el comportamiento físico, la logística y las máquinas de su fábrica de ensamblaje real para simular mejoras sin detener la producción física. ¿Qué tecnología están utilizando?",
+      "answers": [
+        {"id": 1, "answer": "Digital Twin", "correct": true},
+        {"id": 2, "answer": "Edge Computing", "correct": false},
+        {"id": 3, "answer": "Blockchain", "correct": false},
+        {"id": 4, "answer": "RPA (Robotic Process Automation)", "correct": false}
+      ]
+    },
+    {
+      "id": 112,
+      "question": "Una empresa compró un software porque su licencia era muy barata. Cinco años después, se dan cuenta de que los gastos en personal para mantenerlo, servidores, formación y actualizaciones han supuesto un dineral inmenso. ¿Qué concepto financiero ignoraron al evaluar la oferta?",
+      "answers": [
+        {"id": 1, "answer": "ROI (Return on Investment)", "correct": false},
+        {"id": 2, "answer": "TCO (Total Cost of Ownership)", "correct": true},
+        {"id": 3, "answer": "CAPEX (Capital Expenditure)", "correct": false},
+        {"id": 4, "answer": "SLA (Service Level Agreement)", "correct": false}
+      ]
+    },
+    {
+      "id": 113,
+      "question": "Un pequeño comercio decide contratar a una agencia externa para que desarrolle su aplicación móvil en lugar de contratar programadores propios. Según la teoría de Sistemas de Información, ¿cuál es el mayor inconveniente de esta decisión?",
+      "answers": [
+        {"id": 1, "answer": "Alta inversión inicial y costes fijos", "correct": false},
+        {"id": 2, "answer": "Dependencia del proveedor", "correct": true},
+        {"id": 3, "answer": "Menor escalabilidad tecnológica", "correct": false},
+        {"id": 4, "answer": "Implementación lenta", "correct": false}
+      ]
+    },
+    {
+      "id": 114,
+      "question": "Ayer, el sistema de facturación falló al calcular el IVA de ciertos productos y bloqueó las ventas. Hoy, el equipo de TI está introduciendo un parche de código en producción para solucionar este fallo (bug). ¿Qué tipo de mantenimiento están realizando?",
+      "answers": [
+        {"id": 1, "answer": "Mantenimiento Preventivo", "correct": false},
+        {"id": 2, "answer": "Mantenimiento Evolutivo", "correct": false},
+        {"id": 3, "answer": "Mantenimiento Correctivo", "correct": true},
+        {"id": 4, "answer": "Mantenimiento Predictivo", "correct": false}
+      ]
+    },
+    {
+      "id": 115,
+      "question": "El departamento comercial de una empresa utiliza una app web que funciona perfectamente. Sin embargo, solicitan al equipo de TI que añada un nuevo botón para exportar los listados a formato Excel, algo que antes no existía. Atender esta solicitud corresponde a un:",
+      "answers": [
+        {"id": 1, "answer": "Mantenimiento Preventivo", "correct": false},
+        {"id": 2, "answer": "Mantenimiento Evolutivo", "correct": true},
+        {"id": 3, "answer": "Mantenimiento Correctivo", "correct": false},
+        {"id": 4, "answer": "Reversibilidad", "correct": false}
+      ]
+    },
+    {
+      "id": 116,
+      "question": "Un ministerio estatal utiliza un programa desarrollado internamente hace 20 años. Aunque funciona, los dos únicos programadores que entendían el código se han jubilado y no dejaron manuales de diseño. ¿Ante qué tipo de riesgo de obsolescencia se encuentran principalmente?",
+      "answers": [
+        {"id": 1, "answer": "Obsolescencia de Seguridad", "correct": false},
+        {"id": 2, "answer": "Obsolescencia Regulatoria", "correct": false},
+        {"id": 3, "answer": "Obsolescencia Económica", "correct": false},
+        {"id": 4, "answer": "Obsolescencia de Conocimiento", "correct": true}
+      ]
+    },
+    {
+      "id": 117,
+      "question": "El fabricante de un sistema de base de datos comunica a todos sus clientes que, a partir del 1 de enero del próximo año, dejará de publicar actualizaciones, parches de seguridad o dar soporte telefónico para la versión 10 de su producto. ¿Qué obsolescencia se genera en las empresas que usan esa versión?",
+      "answers": [
+        {"id": 1, "answer": "Obsolescencia de Conocimiento", "correct": false},
+        {"id": 2, "answer": "Obsolescencia de Proveedor", "correct": true},
+        {"id": 3, "answer": "Obsolescencia Funcional", "correct": false},
+        {"id": 4, "answer": "Obsolescencia Arquitectónica", "correct": false}
+      ]
+    },
+    {
+      "id": 118,
+      "question": "Un jefe de proyecto necesita estimar cuánto costará desarrollar un nuevo módulo. En lugar de intentar adivinar las 'líneas de código', decide calcularlo contando la cantidad de pantallas de entrada de datos, informes de salida y archivos lógicos que el usuario necesitará. ¿Qué método de estimación está empleando?",
+      "answers": [
+        {"id": 1, "answer": "COCOMO (Constructive Cost Model)", "correct": false},
+        {"id": 2, "answer": "Estimación por Analogía", "correct": false},
+        {"id": 3, "answer": "Método Delphi", "correct": false},
+        {"id": 4, "answer": "Puntos de Función", "correct": true}
+      ]
+    },
+    {
+      "id": 119,
+      "question": "En un entorno de desarrollo de software, dos programadores comparten el mismo teclado y pantalla. Uno se encarga de escribir el código mientras el otro revisa constantemente cada línea introducida para detectar errores y sugerir mejoras. Esta práctica es característica del modelo ágil:",
+      "answers": [
+        {"id": 1, "answer": "Scrum", "correct": false},
+        {"id": 2, "answer": "XP (Extreme Programming)", "correct": true},
+        {"id": 3, "answer": "Kanban", "correct": false},
+        {"id": 4, "answer": "Cascada", "correct": false}
+      ]
+    },
+    {
+      "id": 120,
+      "question": "Un equipo de atención al cliente utiliza un tablero visual en la pared dividido en columnas con post-its. Para evitar cuellos de botella, han establecido una regla estricta: no puede haber más de 3 post-its en la columna 'En Curso' simultáneamente. ¿Qué metodología ágil aplican?",
+      "answers": [
+        {"id": 1, "answer": "Kanban", "correct": true},
+        {"id": 2, "answer": "Scrum", "correct": false},
+        {"id": 3, "answer": "Crystal", "correct": false},
+        {"id": 4, "answer": "Modelo en V", "correct": false}
+      ]
+    },
+    {
+      "id": 121,
+      "question": "Antes de publicar la nueva versión de una aplicación web, los ingenieros suben el código a un servidor interno para escribir y modificar funciones. Este servidor utiliza datos falsos generados por ordenador y permite equivocarse sin afectar a ningún cliente. ¿En qué entorno están trabajando?",
+      "answers": [
+        {"id": 1, "answer": "Entorno de Producción", "correct": false},
+        {"id": 2, "answer": "Entorno de Desarrollo", "correct": true},
+        {"id": 3, "answer": "Entorno de Pruebas", "correct": false},
+        {"id": 4, "answer": "Entorno Shadow IT", "correct": false}
+      ]
+    },
+    {
+      "id": 122,
+      "question": "Una firma especializada externa revisa sistemáticamente todos los procesos, controles y servidores de una empresa para verificar si cumplen de forma estricta con las exigencias del ENS antes de emitirles un certificado válido. Este proceso documentado se define como:",
+      "answers": [
+        {"id": 1, "answer": "Auditoría de Cumplimiento", "correct": true},
+        {"id": 2, "answer": "Peritaje Informático", "correct": false},
+        {"id": 3, "answer": "Mantenimiento Evolutivo", "correct": false},
+        {"id": 4, "answer": "Trazabilidad de Datos", "correct": false}
+      ]
+    },
+    {
+      "id": 123,
+      "question": "Una cadena logística instala pequeños termómetros digitales conectados en sus camiones frigoríficos. Estos dispositivos miden la temperatura cada minuto y envían los datos automáticamente a un servidor central a través de la red 5G para asegurar la cadena de frío. ¿A qué campo tecnológico corresponde este escenario?",
+      "answers": [
+        {"id": 1, "answer": "RPA (Robotic Process Automation)", "correct": false},
+        {"id": 2, "answer": "IoT (Internet of Things)", "correct": true},
+        {"id": 3, "answer": "Blockchain", "correct": false},
+        {"id": 4, "answer": "AR (Augmented Reality)", "correct": false}
+      ]
+    },
+    {
+      "id": 124,
+      "question": "Una empresa despliega su software empaquetando el código fuente junto con todas sus dependencias en unidades ligeras y aisladas. Estas unidades son orquestadas automáticamente por una plataforma, que las arranca o apaga según la demanda web. ¿Qué tecnología basada en la nube están utilizando?",
+      "answers": [
+        {"id": 1, "answer": "IaaS (Infrastructure as a Service)", "correct": false},
+        {"id": 2, "answer": "Contenedores", "correct": true},
+        {"id": 3, "answer": "Archivos Batch", "correct": false},
+        {"id": 4, "answer": "Servidores dedicados físicos", "correct": false}
+      ]
+    },
+    {
+      "id": 125,
+      "question": "El departamento de informática de una universidad quiere formalizar un catálogo de servicios, establecer Acuerdos de Nivel de Servicio para arreglar averías de proyectores y estandarizar cómo gestionan los tickets de soporte del día a día. ¿Qué marco global de buenas prácticas deberían adoptar?",
+      "answers": [
+        {"id": 1, "answer": "COBIT (Control Objectives for Information and Related Technologies)", "correct": false},
+        {"id": 2, "answer": "ISO/IEC 38500", "correct": false},
+        {"id": 3, "answer": "ITIL (Information Technology Infrastructure Library)", "correct": true},
+        {"id": 4, "answer": "PMBOK (Project Management Body of Knowledge)", "correct": false}
+      ]
+    },
+    {
+      "id": 126,
+      "question": "Un equipo técnico decide no programar toda su tienda online como un único bloque gigante de código. En su lugar, crean pequeños programas independientes que se comunican por red: uno solo gestiona usuarios, otro solo gestiona el carrito de compras y otro se encarga de los pagos. ¿Qué arquitectura tecnológica están aplicando?",
+      "answers": [
+        {"id": 1, "answer": "Arquitectura Monolítica", "correct": false},
+        {"id": 2, "answer": "Arquitectura de Microservicios", "correct": true},
+        {"id": 3, "answer": "Mainframe", "correct": false},
+        {"id": 4, "answer": "Base de Datos Jerárquica", "correct": false}
+      ]
+    },
+    {
+      "id": 127,
+      "question": "El director de un Contact Center establece una meta de éxito: \"el tiempo promedio de espera telefónica de los clientes debe ser inferior a 3 minutos\". Para controlar el éxito periódico de este proceso de negocio, utilizan esta métrica de tiempo como un:",
+      "answers": [
+        {"id": 1, "answer": "SLA (Service Level Agreement)", "correct": false},
+        {"id": 2, "answer": "KPI (Key Performance Indicator)", "correct": true},
+        {"id": 3, "answer": "TCO (Total Cost of Ownership)", "correct": false},
+        {"id": 4, "answer": "ROI (Return on Investment)", "correct": false}
+      ]
+    },
+    {
+      "id": 128,
+      "question": "Durante un proyecto informático, una persona se encarga de reunirse con los administrativos de RRHH para entender cómo calculan las nóminas, y luego redacta un documento estructurado explicando qué botones y funciones lógicas deberá tener el nuevo software, sin llegar a escribir una sola línea de código en lenguajes de programación. ¿Qué rol está ejerciendo?",
+      "answers": [
+        {"id": 1, "answer": "Programador", "correct": false},
+        {"id": 2, "answer": "Tester / QA (Quality Assurance)", "correct": false},
+        {"id": 3, "answer": "Analista Funcional", "correct": true},
+        {"id": 4, "answer": "CISO (Chief Information Security Officer)", "correct": false}
+      ]
+    },
+    {
+      "id": 129,
+      "question": "Un empleado de marketing sin conocimientos de informática le dice por chat a un asistente de IA: 'Créame un formulario web de contacto con fondo azul'. La IA genera el código y el empleado simplemente comprueba si visualmente funciona, ignorando por completo la sintaxis del código generado por la máquina. Esta nueva técnica de desarrollo se conoce como:",
+      "answers": [
+        {"id": 1, "answer": "XP (Extreme Programming)", "correct": false},
+        {"id": 2, "answer": "Vibe Coding", "correct": true},
+        {"id": 3, "answer": "Web Scraping", "correct": false},
+        {"id": 4, "answer": "Refactoring", "correct": false}
+      ]
+    },
+    {
+      "id": 130,
+      "question": "Una fábrica se ubica en una zona propensa a fuertes terremotos. El equipo de TI tiene documentados los pasos técnicos exactos a seguir para restaurar los servidores, encender sistemas secundarios en otra ciudad y recuperar los datos desde la nube si el edificio principal queda completamente destruido. Este documento estratégico es un:",
+      "answers": [
+        {"id": 1, "answer": "DRP (Disaster Recovery Plan)", "correct": true},
+        {"id": 2, "answer": "SLA (Service Level Agreement)", "correct": false},
+        {"id": 3, "answer": "NDA (Non-Disclosure Agreement)", "correct": false},
+        {"id": 4, "answer": "Política de Control de Accesos", "correct": false}
+      ]
+    },
+    {
+      "id": 131,
+      "question": "Una empresa contrata un servicio en la nube y el documento legal especifica que si el sistema sufre caídas de red que sumen más del 0.1% del tiempo operativo del mes, el proveedor deberá pagar obligatoriamente una penalización económica al cliente. Este tipo de acuerdo técnico-legal de garantía de servicio se conoce como:",
+      "answers": [
+        {"id": 1, "answer": "NDA (Non-Disclosure Agreement)", "correct": false},
+        {"id": 2, "answer": "BIA (Business Impact Analysis)", "correct": false},
+        {"id": 3, "answer": "SLA (Service Level Agreement)", "correct": true},
+        {"id": 4, "answer": "TCO (Total Cost of Ownership)", "correct": false}
+      ]
     }
   ]
 }

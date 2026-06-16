@@ -35,6 +35,7 @@ function nextQuestion() {
 
     if (selectedTema === 1) {
         if (tema1copy.length === 0) {
+            calculateScore();
             showFinished();
             return;
         }
@@ -42,6 +43,7 @@ function nextQuestion() {
         currentQuestion = tema1copy.splice(n, 1)[0];
     } else if (selectedTema === 2) {
         if (temaToFcopy.length === 0) {
+            calculateScore();
             showFinished();
             return;
         }
@@ -56,7 +58,7 @@ function nextQuestion() {
 
     qTitle.innerHTML = currentQuestion.question;
 
-    if(selectTema === 1){
+    if(selectTema === 1) {
         j.sort(() => Math.random() - 0.5);
         for (let i = 1; i < currentQuestion.answers.length+1; i++) {
             let answer = currentQuestion.answers[j[i - 1]].answer;
@@ -227,4 +229,14 @@ function remindClose() {
 function resetImg() {
     document.getElementById("questionImage").classList.add("hidden");
     document.getElementById("questionImg").src = "";
+}
+
+function calculateScore() {
+    var count = document.getElementById("counterText");
+    var c = count.innerHTML.split("/");
+    var correctCount = parseInt(c[0]);
+    var totalCount = parseInt(c[1]);
+    var failedCount = totalCount - correctCount;
+    var scoreValue = document.getElementById("scoreValue");
+    scoreValue.innerHTML = ((correctCount - failedCount*0.3)/totalCount * 10).toFixed(2);
 }
